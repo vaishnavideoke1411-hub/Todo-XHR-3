@@ -1,0 +1,44 @@
+body{
+    background-color: black;
+}
+
+.highlight{
+    /* border: 4px solid rgb(206, 49, 75); */
+
+    background-color: darkblue;
+}
+
+.card-header h2{
+    height: 50px;
+    overflow: hidden;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+    background-color: darkred;
+    
+}
+
+.card .card-header{
+    background-color:rgb(238, 211, 161);
+}
+
+.card .card-body{
+    /* background-color: rgb(216, 197, 191); */
+    background-color: rgb(91, 109, 55);
+
+}
+
+.spinner{
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+thead{
+    background-color: hotpink;
+}
